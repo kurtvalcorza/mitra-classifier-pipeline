@@ -40,7 +40,7 @@ einops==0.8.2
     # via autogluon-tabular
 einx==0.4.3
     # via autogluon-tabular
-filelock==3.32.6
+filelock==4.3.3
     # via
     #   huggingface-hub
     #   torch
